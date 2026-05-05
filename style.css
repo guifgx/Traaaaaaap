@@ -1,0 +1,73 @@
+body{
+    background-color: lightgray;
+}
+
+.principal{
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana,;
+}
+
+.Texto{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Texto2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.sim{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Destaque{
+    color: firebrick
+}
+
+p{
+    background-color: lightslategray;
+}
+li{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+
+li{
+    font-size: x-large;
+}
+
+h1{
+    color: aliceblue;
+}
+
+h1{
+    background-color: black;
+}
+
+#Principal{
+        background-color: black
+}
+
+.Classe{
+background-color: whitesmoke;
+}
+
+.Classe{
+    font-size: larger;
+}
+
+.Classe{
+    color: rgb(255, 38, 0);
+}
+
+#Principal{
+    color: rgb(255, 0, 0);
+}
+
+#Principal{
+    font-size: larger;
+}
+
+p{
+    color: aliceblue;
+}
+
+.classe1{
+    color: white;
+}
